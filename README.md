@@ -1,5 +1,9 @@
 # HA Home Dashboard
 
+A tiny Home Assistant dashboard in a single Python file, with no extra packages.
+Temperature, humidity, power usage, estimated cost (Korean rates) and weather.
+The UI is in Korean.
+
 Home Assistant의 온도·습도·전력을 보여주는 파이썬 웹앱입니다. 추가 패키지가 필요 없습니다.
 
 ## 기능
