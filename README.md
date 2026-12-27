@@ -29,3 +29,8 @@ python ha_dashboard.py
 ## 보안
 - 토큰과 `config.json`은 저장소에 올리지 마세요.
 - 앱은 HTTP이며 로그인 시도 제한이 없습니다. 외부에 공개할 때는 HTTPS 터널과 Cloudflare Access 같은 추가 인증을 사용하세요.
+## 화면
+
+| 온도 | 전력 |
+|---|---|
+| ![온도 화면](temp.png) | ![전력 화면](power.png) |
