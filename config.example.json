@@ -1,0 +1,21 @@
+{
+  "ha_url": "http://homeassistant.local:8123",
+  "warn_temp": 5,
+  "latitude": 37.5665,
+  "longitude": 126.978,
+  "house_tier": 2,
+  "tier_rates": [
+    120.0,
+    214.6,
+    307.3
+  ],
+  "extra_per_kwh": 14.0,
+  "tax_factor": 1.127,
+  "rooms": [
+    {
+      "name": "거실",
+      "temp": "sensor.living_room_temperature",
+      "humidity": ""
+    }
+  ]
+}
